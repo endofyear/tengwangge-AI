@@ -22,7 +22,17 @@ async function callApi<T>(path: string, init?: RequestInit): Promise<T> {
   return (await res.json()) as T
 }
 
+declare global {
+  interface Window {
+    /** 单文件离线 demo 内联的数据包，存在时优先使用。 */
+    __SITE_DATA__?: StaticBundle
+  }
+}
+
 function loadBundle(): Promise<StaticBundle> {
+  if (typeof window !== 'undefined' && window.__SITE_DATA__) {
+    return Promise.resolve(window.__SITE_DATA__)
+  }
   if (!bundlePromise) {
     bundlePromise = fetch(`${import.meta.env.BASE_URL}data.json`, { cache: 'no-store' }).then((res) => {
       if (!res.ok) throw new Error('静态数据加载失败')
@@ -115,6 +125,6 @@ export function ask(question: string): Promise<AskResult> {
 /** 配图地址：本地静态图直接返回，其余按文生图接口拼装。 */
 export function imageUrl(prompt: string, size = 'square_hd') {
   if (!prompt) return ''
-  if (/^(https?:|images\/|\/)/.test(prompt)) return prompt
+  if (/^(https?:|data:|images\/|\/)/.test(prompt)) return prompt
   return `https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=${encodeURIComponent(prompt)}&image_size=${size}`
 }

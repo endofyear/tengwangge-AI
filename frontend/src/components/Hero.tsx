@@ -1,0 +1,40 @@
+import { imageUrl } from '../api'
+import type { SiteMeta } from '../types'
+
+export default function Hero({ meta }: { meta: SiteMeta }) {
+  return (
+    <section className="hero" id="top">
+      <div className="hero-bg" style={{ backgroundImage: `url(${imageUrl(meta.heroPrompt, 'landscape_16_9')})` }} />
+      <div className="hero-veil" />
+      <div className="container hero-inner">
+        <p className="eyebrow">江西 · 南昌 · 赣江东岸</p>
+        <h1 className="hero-title">
+          {meta.title}
+          <span className="hero-title-en">TENGWANG PAVILION</span>
+        </h1>
+        <p className="hero-quote">{meta.subtitle}</p>
+        <p className="hero-intro">{meta.intro}</p>
+        <div className="hero-actions">
+          <a className="btn btn-primary" href="#artifacts">
+            探索文物
+          </a>
+          <a className="btn btn-ghost" href="#ask">
+            向阁问史
+          </a>
+        </div>
+        <dl className="hero-stats">
+          {meta.stats.map((s) => (
+            <div key={s.label}>
+              <dt>{s.label}</dt>
+              <dd>{s.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+      <a className="hero-scroll" href="#timeline">
+        <span>壹 · 阁之沿革</span>
+        <i />
+      </a>
+    </section>
+  )
+}

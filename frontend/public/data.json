@@ -1,0 +1,640 @@
+{
+  "meta": {
+    "title": "滕王阁",
+    "subtitle": "落霞与孤鹜齐飞 · 秋水共长天一色",
+    "intro": "滕王阁在江西南昌赣江东岸，唐永徽四年（653）由滕王李元婴始建。上元二年（675）王勃作《滕王阁序》，此阁遂名扬千古。此后一千三百余年间屡毁屡建，今阁为 1989 年依梁思成复原草图重建的仿宋式建筑。",
+    "heroPrompt": "Traditional Chinese ink and light color landscape painting, a grand three-tiered pavilion with upturned eaves standing on the bank of a wide river at sunset, misty distant mountains, wild geese flying, warm gold and deep ink tones, elegant classical aesthetic, no text, no watermark",
+    "stats": [
+      {
+        "label": "始建至今",
+        "value": "1373 年"
+      },
+      {
+        "label": "文物与史迹",
+        "value": "8 件"
+      },
+      {
+        "label": "可溯源史料",
+        "value": "13 条"
+      },
+      {
+        "label": "1989 重建落成",
+        "value": "第 29 次"
+      }
+    ],
+    "suggestions": [
+      "滕王阁是谁建的？",
+      "王勃为什么写《滕王阁序》？",
+      "“落霞与孤鹜齐飞”出自哪里？",
+      "滕王阁重建过多少次？",
+      "梁思成和滕王阁有什么关系？",
+      "洪州窑是什么？"
+    ],
+    "disclaimer": "本页为 MVP 示例：史料标注“已核校”者与通行本一致，“待核校”者请以中华书局点校本等原书为准。"
+  },
+  "artifacts": [
+    {
+      "id": "tengwangge-xu",
+      "name": "《滕王阁序》",
+      "era": "唐 · 上元二年（675）",
+      "category": "文学遗产",
+      "tagline": "滕王阁因一篇序文而名满天下",
+      "glyph": "序",
+      "accent": "#9e2b25",
+      "imagePrompt": "Chinese ink wash still life, an opened ancient rice paper scroll with elegant brush calligraphy, ink brush and inkstone on a wooden desk, warm beige tones, soft window light, museum quality, no text watermark",
+      "position": "文本传世 · 收于《王子安集》",
+      "fact": "全名《秋日登洪府滕王阁饯别序》，一名《滕王阁诗序》",
+      "intro": [
+        "上元二年（675），王勃前往交趾探望父亲，途经洪州，恰逢都督阎伯屿重修滕王阁落成，宴饮于阁上。王勃即席写下这篇序文，阁与文自此同辉。",
+        "序文由洪州形胜写到宴游之乐，再由景入情，抒发“兴尽悲来”的身世之感，最后以一首七言诗作结，是中国骈文史上的代表之作。"
+      ],
+      "highlights": [
+        {
+          "title": "落霞孤鹜",
+          "text": "“落霞与孤鹜齐飞，秋水共长天一色”以色彩与动静相对照，成为描写江天暮色的千古名句。"
+        },
+        {
+          "title": "豫章故郡",
+          "text": "开篇“豫章故郡，洪都新府”点明洪州沿革，也留下唐代地名与建置的一手文学材料。"
+        },
+        {
+          "title": "阁以文传",
+          "text": "后世历代重修滕王阁，多将《滕王阁序》刻石或悬于阁中，文与阁互为表里。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "twgx-1",
+          "title": "秋日登洪府滕王阁饯别序",
+          "author": "王勃",
+          "era": "唐",
+          "locator": "《王子安集》卷五；《文苑英华》卷七一七",
+          "quote": "落霞与孤鹜齐飞，秋水共长天一色。",
+          "note": "序文全文可核对“豫章故郡”“星分翼轸”等句。建议使用中华书局点校本或维基文库影印对照。",
+          "url": "https://zh.wikisource.org/wiki/%E6%BB%95%E7%8E%8B%E9%96%A3%E5%BA%8F",
+          "status": "已核校"
+        },
+        {
+          "id": "twgx-2",
+          "title": "唐摭言",
+          "author": "王定保",
+          "era": "五代",
+          "locator": "卷五",
+          "quote": "勃虽在座，而阎公意属子婿孟学士者为之，已宿构矣。",
+          "note": "记载王勃即席作序、阎伯屿由不悦转为叹服的经过。属笔记小说类材料，宜与文集、正史互证，不宜单独作为史实。",
+          "url": "https://zh.wikisource.org/wiki/%E5%94%90%E6%91%AD%E8%A8%80",
+          "status": "待核校"
+        }
+      ],
+      "keywords": [
+        "滕王阁序",
+        "王勃",
+        "落霞",
+        "孤鹜",
+        "秋水",
+        "骈文",
+        "序文",
+        "阎伯屿",
+        "豫章故郡",
+        "兴尽悲来",
+        "文章",
+        "写了什么"
+      ],
+      "related": [
+        "hanyu-ji",
+        "li-yingyuan"
+      ]
+    },
+    {
+      "id": "hanyu-ji",
+      "name": "《新修滕王阁记》碑",
+      "era": "唐 · 元和十五年（820）",
+      "category": "碑刻文献",
+      "tagline": "韩愈未曾登阁，却为它写下“江南第一”",
+      "glyph": "碑",
+      "accent": "#6b4f2a",
+      "imagePrompt": "Chinese stone stele with engraved classical Chinese characters, weathered grey stone, moss at the base, temple courtyard background, soft daylight, documentary photography, no watermark",
+      "position": "碑记 · 收于《昌黎先生集》",
+      "fact": "韩愈自述“未得造观”，凭图画与传闻作记",
+      "intro": [
+        "元和十五年，洪州刺史王仲舒重修滕王阁，请韩愈作记。韩愈在文中坦言自己并未亲临，只能依图画与听闻来写，却留下了“江南多临观之美，而滕王阁独为第一”的评语。",
+        "这篇记与王勃序并称，成为滕王阁历史上另一篇关键文本。后世修阁，多以二文并举，刻石立于阁中。"
+      ],
+      "highlights": [
+        {
+          "title": "江南第一",
+          "text": "韩愈以“瑰伟绝特”四字概括滕王阁形制，确立了它在江南楼阁中的地位。"
+        },
+        {
+          "title": "以记为史",
+          "text": "记中所述修阁缘起、工期与主事者，是研究唐代洪州地方营造的重要材料。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "hyj-1",
+          "title": "新修滕王阁记",
+          "author": "韩愈",
+          "era": "唐",
+          "locator": "《昌黎先生集》卷十三",
+          "quote": "江南多临观之美，而滕王阁独为第一，有瑰伟绝特之称。",
+          "note": "记文全文可查；韩愈自述“未得造观”，写作依据为图与传闻。",
+          "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E4%BF%AE%E6%BB%95%E7%8E%8B%E9%96%A3%E8%A8%98",
+          "status": "已核校"
+        },
+        {
+          "id": "hyj-2",
+          "title": "韩愈年谱",
+          "author": "洪兴祖 等",
+          "era": "宋",
+          "locator": "元和十五年条",
+          "quote": "（年谱系年，无长引文）",
+          "note": "用于确认作记年代为元和十五年。不同年谱系年略有出入，需核对版本。",
+          "url": "",
+          "status": "待核校"
+        }
+      ],
+      "keywords": [
+        "韩愈",
+        "新修滕王阁记",
+        "江南第一",
+        "王仲舒",
+        "碑记",
+        "瑰伟绝特",
+        "唐代碑刻"
+      ],
+      "related": [
+        "tengwangge-xu",
+        "ming-bei"
+      ]
+    },
+    {
+      "id": "li-yingyuan",
+      "name": "滕王李元婴",
+      "era": "唐 · 贞观至文明年间",
+      "category": "人物史迹",
+      "tagline": "阁以王名：一位宗室都督与洪州的营建",
+      "glyph": "王",
+      "accent": "#3f6b5e",
+      "imagePrompt": "Traditional Chinese portrait painting of a Tang dynasty nobleman in round collar robe and futou hat, seated, muted mineral colors on silk, aged texture, museum painting style, no text",
+      "position": "人物 · 《旧唐书》有传",
+      "fact": "唐高祖李渊第二十二子，贞观十三年封滕王",
+      "intro": [
+        "李元婴是唐高祖李渊第二十二子，贞观十三年封滕王。永徽四年（653），他出任洪州都督，在赣江之滨营建楼阁，后世称之为“滕王阁”。",
+        "《旧唐书》本传记其性情骄纵、好游宴，正史评价多有贬辞。阅读时宜将正史记载与后世文学化的传说分开看待。"
+      ],
+      "highlights": [
+        {
+          "title": "阁以王名",
+          "text": "“滕王阁”之名来自建阁者李元婴的封号，而非地名，这是理解此阁身世的第一把钥匙。"
+        },
+        {
+          "title": "始建之年",
+          "text": "通行说法为唐永徽四年（653）。不同文献对具体年月的表述略有差异，引用时宜标注“一说”。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "lyy-1",
+          "title": "旧唐书·太宗诸子传",
+          "author": "刘昫 等",
+          "era": "后晋",
+          "locator": "卷六十四",
+          "quote": "滕王元婴，高祖第二十二子也。",
+          "note": "正史本传，记封爵与历官。建议以中华书局点校本核对全文。",
+          "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B764",
+          "status": "待核校"
+        },
+        {
+          "id": "lyy-2",
+          "title": "新唐书·高祖诸子传",
+          "author": "欧阳修、宋祁 等",
+          "era": "宋",
+          "locator": "卷七十九",
+          "quote": "（本传记封滕王事，文字待核）",
+          "note": "《新唐书》与《旧唐书》互有详略，可对读封爵、历官与卒年。",
+          "url": "",
+          "status": "待核校"
+        }
+      ],
+      "keywords": [
+        "滕王",
+        "李元婴",
+        "谁建",
+        "始建",
+        "653",
+        "永徽",
+        "高祖",
+        "都督",
+        "为什么叫滕王阁",
+        "名字由来"
+      ],
+      "related": [
+        "tengwangge-xu",
+        "wadang"
+      ]
+    },
+    {
+      "id": "wadang",
+      "name": "唐 · 莲花纹瓦当",
+      "era": "唐",
+      "category": "建筑构件",
+      "tagline": "从一片瓦当，想象唐代楼阁的屋顶",
+      "glyph": "瓦",
+      "accent": "#8a5a3b",
+      "imagePrompt": "Close-up museum photograph of a Tang dynasty grey terracotta roof tile end with eight-petal lotus pattern, subtle soil encrustation, dark background, dramatic museum lighting, macro detail",
+      "position": "建筑构件 · 檐口端饰",
+      "fact": "瓦当兼具护檐与装饰之用，唐代流行莲花纹",
+      "intro": [
+        "瓦当是筒瓦端头的遮挡构件，兼有护檐与装饰之用。唐代常见的莲花纹瓦当以八瓣莲花为中心，瓣形饱满，是识别唐代建筑遗址的典型标本。",
+        "滕王阁历代兴废，唐代原构早已无存。阁址及南昌地区采集的唐宋建筑构件，为推想早期楼阁的形制与尺度提供了实物线索。"
+      ],
+      "highlights": [
+        {
+          "title": "纹样即年代",
+          "text": "莲花纹的瓣数、莲心样式与边轮宽窄，是考古断代的常用依据之一。"
+        },
+        {
+          "title": "无原构之憾",
+          "text": "今阁为 1989 年重建的仿宋式建筑，唐代原貌只能依靠文献、图像与构件残片综合推想。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "wad-1",
+          "title": "中国古代建筑史",
+          "author": "刘敦桢 主编",
+          "era": "现代（1980）",
+          "locator": "第二卷·隋唐五代建筑",
+          "quote": "（通论性描述，无单一引文）",
+          "note": "用于形制与纹样的通论说明。具体出土地点、层位与馆藏编号须依据考古报告，本条目属示例性内容。",
+          "url": "",
+          "status": "待核校"
+        }
+      ],
+      "keywords": [
+        "瓦当",
+        "莲花纹",
+        "建筑构件",
+        "屋顶",
+        "唐代建筑",
+        "考古",
+        "残片",
+        "檐"
+      ],
+      "related": [
+        "li-yingyuan",
+        "qing-tu"
+      ]
+    },
+    {
+      "id": "hongzhou-yao",
+      "name": "洪州窑青瓷",
+      "era": "唐 · 五代",
+      "category": "陶瓷器",
+      "tagline": "陆羽《茶经》里被评“褐”的洪州瓷",
+      "glyph": "瓷",
+      "accent": "#2f6b73",
+      "imagePrompt": "Museum still life of Tang dynasty celadon glazed ceramic bowl and ewer with brownish green glaze, soft reflections, pale grey background, professional artifact photography, no text",
+      "position": "陶瓷 · 唐代六大青瓷名窑之一",
+      "fact": "窑址位于今江西丰城一带，唐代已烧造青瓷",
+      "intro": [
+        "洪州窑位于今江西丰城一带，是唐代青瓷名窑之一。陆羽《茶经》评各地茶碗，称“洪州瓷褐，茶色黑”，虽评价不高，却留下了唐代江西制瓷的一手记录。",
+        "洪州窑器类以碗、盏、壶为主，釉色青中泛褐，与滕王阁所在的洪州地区日常生活关系密切，也是理解唐代江西地方经济的一条线索。"
+      ],
+      "highlights": [
+        {
+          "title": "茶经评瓷",
+          "text": "《茶经》以茶色衬瓷色，把瓷器的审美与饮茶实践联系起来，是唐代器物观念的重要材料。"
+        },
+        {
+          "title": "地方与名窑",
+          "text": "洪州窑的兴衰与赣江水运、地方窑业传统相关，可与滕王阁的营建背景对读。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "hzy-1",
+          "title": "茶经·四之器",
+          "author": "陆羽",
+          "era": "唐",
+          "locator": "卷中·四之器（碗）",
+          "quote": "洪州瓷褐，茶色黑，悉不宜茶。",
+          "note": "《茶经》评碗文字，通行本作“洪州瓷褐”；版本异文可参校。",
+          "url": "https://zh.wikisource.org/wiki/%E8%8C%B6%E7%B6%93",
+          "status": "已核校"
+        }
+      ],
+      "keywords": [
+        "洪州窑",
+        "青瓷",
+        "茶经",
+        "陆羽",
+        "瓷器",
+        "陶瓷",
+        "茶碗",
+        "丰城",
+        "窑"
+      ],
+      "related": [
+        "wadang",
+        "ming-bei"
+      ]
+    },
+    {
+      "id": "ming-bei",
+      "name": "明 · 重修滕王阁记碑",
+      "era": "明",
+      "category": "碑刻",
+      "tagline": "朝代更迭中的一次次重建",
+      "glyph": "重",
+      "accent": "#7a5c8a",
+      "imagePrompt": "Ancient Chinese stone inscription tablet in a dim hall, rows of carved characters, rubbing texture, warm side light, historical archive feeling, no watermark",
+      "position": "碑刻 · 地方官倡修",
+      "fact": "明代多次重修，碑记详列倡修官员、捐资者与工期",
+      "intro": [
+        "滕王阁自唐以来屡毁屡建。明代地方官多次主持重修，并刻碑记事，碑文往往详列倡修官员、捐资者与工期，是研究地方社会运作的重要资料。",
+        "本条目为示例条目：明代碑记不止一种，具体碑名、立碑年份与现存情况需依据《南昌府志》及现存碑刻拓片核校。"
+      ],
+      "highlights": [
+        {
+          "title": "碑记的社会史",
+          "text": "谁倡修、谁捐资、工期几何，碑文中的这些细节比“重修”二字更能说明地方如何组织公共工程。"
+        },
+        {
+          "title": "屡毁屡建",
+          "text": "滕王阁的“重建史”本身就是一部缩微的南昌城市史，火灾、兵燹与水患是常见的毁阁原因。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "mbei-1",
+          "title": "南昌府志",
+          "author": "范淶 等 修",
+          "era": "明万历",
+          "locator": "卷次待核",
+          "quote": "（原文待补录）",
+          "note": "示例条目：方志中的修阁记载需调阅原书核对卷次与文字，不宜据二手转述引用。",
+          "url": "",
+          "status": "待核校"
+        },
+        {
+          "id": "mbei-2",
+          "title": "滕王阁志",
+          "author": "编者待考",
+          "era": "现代",
+          "locator": "重修纪事部分",
+          "quote": "（汇编材料，无单一引文）",
+          "note": "今人汇编的专志便于检索历代修阁记录，但引用时应溯源至所收原始文献。",
+          "url": "",
+          "status": "待核校"
+        }
+      ],
+      "keywords": [
+        "明代",
+        "重修",
+        "碑",
+        "府志",
+        "南昌府志",
+        "捐资",
+        "火灾",
+        "毁",
+        "修建"
+      ],
+      "related": [
+        "hanyu-ji",
+        "qing-tu"
+      ]
+    },
+    {
+      "id": "qing-tu",
+      "name": "清 · 滕王阁图",
+      "era": "清",
+      "category": "图像文献",
+      "tagline": "毁于兵火之前，它曾是什么样子",
+      "glyph": "图",
+      "accent": "#4a6fa5",
+      "imagePrompt": "Qing dynasty style Chinese landscape painting of a three-story pavilion with curved eaves beside a wide river, boats and distant hills, muted blue and ochre mineral pigments on aged silk, no text",
+      "position": "图像 · 方志插图与版画",
+      "fact": "原阁于 1926 年毁于兵火，原构不存",
+      "intro": [
+        "清代多幅方志插图与版画描绘了滕王阁的形制：重檐、三层回廊、临江而建。这些图像虽非严格测绘图，却是重建前最直观的视觉材料。",
+        "1926 年，滕王阁毁于兵火，原构不存。此后数十年间，人们只能借助图像与文献想象它的旧貌，直到 1989 年新阁落成。"
+      ],
+      "highlights": [
+        {
+          "title": "以图证史",
+          "text": "图像史料需要标注版本、绘制年代与收藏机构，否则容易把晚出的想象图当作写实记录。"
+        },
+        {
+          "title": "兵火之劫",
+          "text": "1926 年的焚毁是滕王阁历史的关键断点，此后“重建”成为二十世纪的核心议题。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "qtu-1",
+          "title": "南昌府志·图说",
+          "author": "佚名",
+          "era": "清",
+          "locator": "舆图 / 城池图部分",
+          "quote": "（图像材料，无文字引文）",
+          "note": "示例条目：需标注具体版本（如康熙、乾隆、同治各本）与收藏机构。",
+          "url": "",
+          "status": "待核校"
+        }
+      ],
+      "keywords": [
+        "清代",
+        "图",
+        "版画",
+        "插图",
+        "兵火",
+        "1926",
+        "焚毁",
+        "旧貌",
+        "样子",
+        "原貌"
+      ],
+      "related": [
+        "ming-bei",
+        "liangsicheng"
+      ]
+    },
+    {
+      "id": "liangsicheng",
+      "name": "梁思成绘滕王阁草图",
+      "era": "1942 · 1989 重建",
+      "category": "建筑图纸",
+      "tagline": "一张 1942 年的草图，成为重建的设计依据",
+      "glyph": "绘",
+      "accent": "#a8791f",
+      "imagePrompt": "Vintage architectural pencil and ink sketch of a multi-tiered Chinese pavilion on aged tracing paper, measured drawing with annotations, sepia tones, archival document, no readable text",
+      "position": "图纸 · 中国营造学社",
+      "fact": "1989 年落成的新阁以梁思成复原草图为主要设计依据",
+      "intro": [
+        "1942 年，建筑学家梁思成与莫宗江等根据《营造法式》、文献与旧图，绘制了滕王阁复原草图，尝试推想宋代式样。",
+        "1989 年重阳，新阁落成，这份草图成为主要设计依据。新阁采用钢筋混凝土仿木结构，是当代南昌的城市地标。"
+      ],
+      "highlights": [
+        {
+          "title": "营造学社的方法",
+          "text": "以法式规矩推求形制、以文献校核比例，是梁思成团队复原古建筑的典型路径。"
+        },
+        {
+          "title": "第 29 次重建",
+          "text": "“29 次重建”是常见说法，统计口径包含重修与重建，引用时宜注明来源。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "lsc-1",
+          "title": "滕王阁复原图（草图）",
+          "author": "梁思成 等",
+          "era": "1942",
+          "locator": "中国营造学社时期图纸",
+          "quote": "（图纸材料，无文字引文）",
+          "note": "图纸现存与发表出处待核校（一说与《中国营造学社汇刊》相关文献同出）。",
+          "url": "",
+          "status": "待核校"
+        },
+        {
+          "id": "lsc-2",
+          "title": "滕王阁重建纪事",
+          "author": "南昌市地方志编纂部门",
+          "era": "现代",
+          "locator": "1983—1989 年重建部分",
+          "quote": "（纪事材料，无单一引文）",
+          "note": "用于确认 1989 年 10 月 8 日落成、设计依据等事实，需核对正式出版的地方志。",
+          "url": "",
+          "status": "待核校"
+        }
+      ],
+      "keywords": [
+        "梁思成",
+        "重建",
+        "1989",
+        "29次",
+        "二十九次",
+        "草图",
+        "设计",
+        "营造学社",
+        "莫宗江",
+        "重建多少次",
+        "新阁"
+      ],
+      "related": [
+        "qing-tu",
+        "wadang"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "year": "653",
+      "title": "始建",
+      "text": "唐永徽四年，滕王李元婴都督洪州，在赣江之滨营建楼阁，后世称滕王阁。",
+      "artifactId": "li-yingyuan"
+    },
+    {
+      "year": "675",
+      "title": "王勃作序",
+      "text": "上元二年，王勃途经洪州，即席作《滕王阁序》，“落霞与孤鹜齐飞”自此传诵。",
+      "artifactId": "tengwangge-xu"
+    },
+    {
+      "year": "820",
+      "title": "韩愈作记",
+      "text": "元和十五年，刺史王仲舒重修，韩愈作《新修滕王阁记》，称其“江南第一”。",
+      "artifactId": "hanyu-ji"
+    },
+    {
+      "year": "宋",
+      "title": "屡毁屡修",
+      "text": "宋代多次修葺，形制与位置有所变动，具体年代与规模待据方志核校。",
+      "artifactId": "wadang"
+    },
+    {
+      "year": "明",
+      "title": "碑记载重修",
+      "text": "明代地方官多次主持重修，并刻碑记事，留下倡修者、捐资者与工期的记录。",
+      "artifactId": "ming-bei"
+    },
+    {
+      "year": "清",
+      "title": "图像留影",
+      "text": "清代方志插图与版画留下重建前的形象，成为今日想象旧阁的依据之一。",
+      "artifactId": "qing-tu"
+    },
+    {
+      "year": "1926",
+      "title": "毁于兵火",
+      "text": "原阁在战火中被焚毁，原构不存（具体经过待据民国报刊与方志核校）。",
+      "artifactId": "qing-tu"
+    },
+    {
+      "year": "1942",
+      "title": "梁思成绘草图",
+      "text": "建筑学家梁思成等绘制滕王阁复原草图，尝试推想宋代式样。",
+      "artifactId": "liangsicheng"
+    },
+    {
+      "year": "1989",
+      "title": "新阁落成",
+      "text": "1989 年 10 月 8 日（重阳），依复原草图设计的仿宋式新阁落成。",
+      "artifactId": "liangsicheng"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-name",
+      "question": "滕王阁为什么叫“滕王阁”？",
+      "answer": "“滕王”是唐高祖李渊第二十二子李元婴的封号。永徽四年（653）他出任洪州都督，在赣江边营建楼阁，后人便以他的封号称此阁为“滕王阁”。",
+      "keywords": [
+        "为什么叫",
+        "名字",
+        "由来",
+        "滕王是谁",
+        "命名的"
+      ],
+      "artifactIds": [
+        "li-yingyuan"
+      ]
+    },
+    {
+      "id": "faq-rebuild",
+      "question": "滕王阁重建过多少次？",
+      "answer": "常见说法是“重建 29 次”，但这个数字的统计口径（重修、重建、移址是否计入）并不统一。可以确定的是：唐代始建后屡毁屡建，1926 年毁于兵火，1989 年 10 月 8 日落成的新阁为当代所见。",
+      "keywords": [
+        "多少次",
+        "几次",
+        "重建",
+        "29",
+        "二十九",
+        "现在这座"
+      ],
+      "artifactIds": [
+        "liangsicheng",
+        "qing-tu"
+      ]
+    },
+    {
+      "id": "faq-source",
+      "question": "这些史料可以溯源到哪里？",
+      "answer": "每件文物的详情页都列出“史料出处”，包含题名、作者、时代、卷次与可点击的原文链接（如维基文库《滕王阁序》全文）。标注“待核校”的条目表示引文或卷次仍需回到原书核对，MVP 阶段建议以中华书局点校本为准。",
+      "keywords": [
+        "溯源",
+        "史料出处",
+        "来源",
+        "可信",
+        "链接",
+        "出处",
+        "核校"
+      ],
+      "artifactIds": [
+        "tengwangge-xu",
+        "hanyu-ji"
+      ]
+    }
+  ]
+}

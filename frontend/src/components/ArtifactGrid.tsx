@@ -4,11 +4,12 @@ import type { ArtifactSummary } from '../types'
 
 interface Props {
   items: ArtifactSummary[]
+  fill?: boolean
 }
 
-export default function ArtifactGrid({ items }: Props) {
+export default function ArtifactGrid({ items, fill = false }: Props) {
   return (
-    <div className="artifact-grid">
+    <div className={`artifact-grid ${fill ? 'fill' : ''}`}>
       {items.map((a) => (
         <Link key={a.id} className="artifact-card" to={`/artifacts/${a.id}`} style={{ ['--accent' as string]: a.accent }}>
           <div className="artifact-media">

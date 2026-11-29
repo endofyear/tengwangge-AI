@@ -11,7 +11,7 @@ export default function ArtifactsPage() {
   const filtered = category === '全部' ? artifacts : artifacts.filter((a) => a.category === category)
 
   return (
-    <div className="container page-inner">
+    <div className="container screen page-inner">
       <nav className="breadcrumb">
         <Link to="/">首页</Link>
         <span>/</span>
@@ -19,8 +19,10 @@ export default function ArtifactsPage() {
       </nav>
 
       <header className="page-head">
-        <p className="page-kicker">贰</p>
-        <h1>阁中文物</h1>
+        <div>
+          <p className="page-kicker">叁</p>
+          <h1>阁中文物</h1>
+        </div>
         <p>文本、碑刻、建筑构件与图像。点开任一文物，可读故事、展开史料出处，并回到原文溯源。</p>
       </header>
 
@@ -39,10 +41,10 @@ export default function ArtifactsPage() {
         ))}
       </div>
 
-      <ArtifactGrid items={filtered} />
+      <ArtifactGrid items={filtered} fill />
 
-      <div className="page-foot">
-        <Link className="btn btn-line" to="/ask">
+      <div className="screen-foot">
+        <Link className="text-link" to="/ask">
           对文物有疑问？去问史 →
         </Link>
       </div>

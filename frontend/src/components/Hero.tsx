@@ -19,6 +19,9 @@ export default function Hero({ meta }: { meta: SiteMeta }) {
           <Link className="btn btn-primary" to="/artifacts">
             探索文物
           </Link>
+          <Link className="btn btn-ghost" to="/timeline">
+            阁之沿革
+          </Link>
           <Link className="btn btn-ghost" to="/ask">
             向阁问史
           </Link>
@@ -31,11 +34,8 @@ export default function Hero({ meta }: { meta: SiteMeta }) {
             </div>
           ))}
         </dl>
+        <p className="hero-note">{meta.disclaimer}</p>
       </div>
-      <Link className="hero-scroll" to="/timeline">
-        <span>壹 · 阁之沿革</span>
-        <i />
-      </Link>
     </section>
   )
 }

@@ -6,7 +6,7 @@ export default function TimelinePage() {
   const { timeline } = useSiteData()
 
   return (
-    <div className="container page-inner">
+    <div className="container screen page-inner">
       <nav className="breadcrumb">
         <Link to="/">首页</Link>
         <span>/</span>
@@ -14,17 +14,17 @@ export default function TimelinePage() {
       </nav>
 
       <header className="page-head">
-        <p className="page-kicker">壹</p>
-        <h1>阁之沿革</h1>
-        <p>
-          从永徽始建到 1989 年新阁落成，一千三百余年间屡毁屡建。每个时点都能进入对应文物，查看史料出处与溯源链接。
-        </p>
+        <div>
+          <p className="page-kicker">贰</p>
+          <h1>阁之沿革</h1>
+        </div>
+        <p>从永徽始建到 1989 年新阁落成，一千三百余年间屡毁屡建。点击任一时点，进入对应文物查看史料出处。</p>
       </header>
 
       <Timeline events={timeline} />
 
-      <div className="page-foot">
-        <Link className="btn btn-line" to="/artifacts">
+      <div className="screen-foot">
+        <Link className="text-link" to="/artifacts">
           接着看：阁中文物 →
         </Link>
       </div>

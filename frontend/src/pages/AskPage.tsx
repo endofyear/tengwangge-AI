@@ -9,7 +9,7 @@ export default function AskPage() {
   const question = search.get('q') ?? ''
 
   return (
-    <div className="container page-inner">
+    <div className="container screen page-inner">
       <nav className="breadcrumb">
         <span>
           <Link to="/">首页</Link>

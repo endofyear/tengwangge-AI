@@ -1,24 +1,38 @@
 import { useEffect } from 'react'
-import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
+import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { useSiteData } from '../store'
 
 const navItems = [
-  { to: '/', label: '首页', end: true },
-  { to: '/timeline', label: '沿革' },
-  { to: '/artifacts', label: '文物' },
-  { to: '/ask', label: '问史' },
+  { to: '/', label: '首页', num: '01' },
+  { to: '/timeline', label: '沿革', num: '02' },
+  { to: '/artifacts', label: '文物', num: '03' },
+  { to: '/ask', label: '问史', num: '04' },
 ]
-
-function ScrollToTop() {
-  const { pathname } = useLocation()
-  useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'auto' })
-  }, [pathname])
-  return null
-}
 
 export default function Layout() {
   const { meta, error, reload } = useSiteData()
+  const { pathname } = useLocation()
+  const navigate = useNavigate()
+
+  const index = navItems.findIndex((p) => p.to === pathname)
+  const prev = index > 0 ? navItems[index - 1] : null
+  const next = index >= 0 && index < navItems.length - 1 ? navItems[index + 1] : null
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'auto' })
+  }, [pathname])
+
+  useEffect(() => {
+    if (index < 0) return
+    const onKey = (e: KeyboardEvent) => {
+      const tag = (e.target as HTMLElement | null)?.tagName
+      if (tag === 'INPUT' || tag === 'TEXTAREA') return
+      if (e.key === 'ArrowRight' && next) navigate(next.to)
+      if (e.key === 'ArrowLeft' && prev) navigate(prev.to)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [index, next, prev, navigate])
 
   if (!meta && error) {
     return (
@@ -44,7 +58,6 @@ export default function Layout() {
 
   return (
     <div className="site">
-      <ScrollToTop />
       <header className="site-header">
         <div className="container header-inner">
           <Link className="brand" to="/">
@@ -56,7 +69,7 @@ export default function Layout() {
           </Link>
           <nav className="site-nav">
             {navItems.map((item) => (
-              <NavLink key={item.to} to={item.to} end={item.end} className={({ isActive }) => (isActive ? 'active' : '')}>
+              <NavLink key={item.to} to={item.to} end={item.to === '/'} className={({ isActive }) => (isActive ? 'active' : '')}>
                 {item.label}
               </NavLink>
             ))}
@@ -65,35 +78,28 @@ export default function Layout() {
         </div>
       </header>
 
-      {error && (
-        <div className="container">
-          <p className="inline-error">{error}</p>
-        </div>
-      )}
-
       <main className="page">
         <Outlet />
       </main>
 
-      <footer className="site-footer">
-        <div className="container footer-inner">
-          <div>
-            <span className="brand-seal small">滕</span>
-            <p className="footer-title">滕王阁 · 历史与文物</p>
-            <p className="footer-sub">落霞与孤鹜齐飞，秋水共长天一色</p>
-          </div>
-          <div className="footer-right">
-            <nav className="footer-nav">
-              {navItems.map((item) => (
-                <Link key={item.to} to={item.to}>
-                  {item.label}
-                </Link>
-              ))}
-            </nav>
-            <p className="footer-note">{meta.disclaimer}</p>
-          </div>
-        </div>
-      </footer>
+      {index >= 0 && (
+        <nav className="page-nav" aria-label="页面导览">
+          <span className="page-nav-count">
+            {navItems[index].num}
+            <i>/ 04</i>
+          </span>
+          {prev ? (
+            <Link to={prev.to}>← {prev.label}</Link>
+          ) : (
+            <span className="page-nav-empty">←</span>
+          )}
+          {next ? (
+            <Link to={next.to}>{next.label} →</Link>
+          ) : (
+            <span className="page-nav-empty">→</span>
+          )}
+        </nav>
+      )}
     </div>
   )
 }

@@ -89,7 +89,7 @@ var artifacts = []Artifact{
 		Tagline:     "滕王阁因一篇序文而名满天下",
 		Glyph:       "序",
 		Accent:      "#9e2b25",
-		ImagePrompt: "Chinese ink wash still life, an opened ancient rice paper scroll with elegant brush calligraphy, ink brush and inkstone on a wooden desk, warm beige tones, soft window light, museum quality, no text watermark",
+		ImagePrompt: "images/tengwangge-xu.jpg",
 		Position:    "文本传世 · 收于《王子安集》",
 		Fact:        "全名《秋日登洪府滕王阁饯别序》，一名《滕王阁诗序》",
 		Intro: []string{
@@ -136,7 +136,7 @@ var artifacts = []Artifact{
 		Tagline:     "韩愈未曾登阁，却为它写下“江南第一”",
 		Glyph:       "碑",
 		Accent:      "#6b4f2a",
-		ImagePrompt: "Chinese stone stele with engraved classical Chinese characters, weathered grey stone, moss at the base, temple courtyard background, soft daylight, documentary photography, no watermark",
+		ImagePrompt: "images/hanyu-ji.jpg",
 		Position:    "碑记 · 收于《昌黎先生集》",
 		Fact:        "韩愈自述“未得造观”，凭图画与传闻作记",
 		Intro: []string{
@@ -182,7 +182,7 @@ var artifacts = []Artifact{
 		Tagline:     "阁以王名：一位宗室都督与洪州的营建",
 		Glyph:       "王",
 		Accent:      "#3f6b5e",
-		ImagePrompt: "Traditional Chinese portrait painting of a Tang dynasty nobleman in round collar robe and futou hat, seated, muted mineral colors on silk, aged texture, museum painting style, no text",
+		ImagePrompt: "images/li-yingyuan.jpg",
 		Position:    "人物 · 《旧唐书》有传",
 		Fact:        "唐高祖李渊第二十二子，贞观十三年封滕王",
 		Intro: []string{
@@ -228,7 +228,7 @@ var artifacts = []Artifact{
 		Tagline:     "从一片瓦当，想象唐代楼阁的屋顶",
 		Glyph:       "瓦",
 		Accent:      "#8a5a3b",
-		ImagePrompt: "Close-up museum photograph of a Tang dynasty grey terracotta roof tile end with eight-petal lotus pattern, subtle soil encrustation, dark background, dramatic museum lighting, macro detail",
+		ImagePrompt: "images/wadang.jpg",
 		Position:    "建筑构件 · 檐口端饰",
 		Fact:        "瓦当兼具护檐与装饰之用，唐代流行莲花纹",
 		Intro: []string{
@@ -263,7 +263,7 @@ var artifacts = []Artifact{
 		Tagline:     "陆羽《茶经》里被评“褐”的洪州瓷",
 		Glyph:       "瓷",
 		Accent:      "#2f6b73",
-		ImagePrompt: "Museum still life of Tang dynasty celadon glazed ceramic bowl and ewer with brownish green glaze, soft reflections, pale grey background, professional artifact photography, no text",
+		ImagePrompt: "images/hongzhou-yao.jpg",
 		Position:    "陶瓷 · 唐代六大青瓷名窑之一",
 		Fact:        "窑址位于今江西丰城一带，唐代已烧造青瓷",
 		Intro: []string{
@@ -298,7 +298,7 @@ var artifacts = []Artifact{
 		Tagline:     "朝代更迭中的一次次重建",
 		Glyph:       "重",
 		Accent:      "#7a5c8a",
-		ImagePrompt: "Ancient Chinese stone inscription tablet in a dim hall, rows of carved characters, rubbing texture, warm side light, historical archive feeling, no watermark",
+		ImagePrompt: "images/ming-bei.jpg",
 		Position:    "碑刻 · 地方官倡修",
 		Fact:        "明代多次重修，碑记详列倡修官员、捐资者与工期",
 		Intro: []string{
@@ -344,7 +344,7 @@ var artifacts = []Artifact{
 		Tagline:     "毁于兵火之前，它曾是什么样子",
 		Glyph:       "图",
 		Accent:      "#4a6fa5",
-		ImagePrompt: "Qing dynasty style Chinese landscape painting of a three-story pavilion with curved eaves beside a wide river, boats and distant hills, muted blue and ochre mineral pigments on aged silk, no text",
+		ImagePrompt: "images/qing-tu.jpg",
 		Position:    "图像 · 方志插图与版画",
 		Fact:        "原阁于 1926 年毁于兵火，原构不存",
 		Intro: []string{
@@ -379,7 +379,7 @@ var artifacts = []Artifact{
 		Tagline:     "一张 1942 年的草图，成为重建的设计依据",
 		Glyph:       "绘",
 		Accent:      "#a8791f",
-		ImagePrompt: "Vintage architectural pencil and ink sketch of a multi-tiered Chinese pavilion on aged tracing paper, measured drawing with annotations, sepia tones, archival document, no readable text",
+		ImagePrompt: "images/liangsicheng.jpg",
 		Position:    "图纸 · 中国营造学社",
 		Fact:        "1989 年落成的新阁以梁思成复原草图为主要设计依据",
 		Intro: []string{
@@ -491,7 +491,7 @@ func meta() SiteMeta {
 		Title:      "滕王阁",
 		Subtitle:   "落霞与孤鹜齐飞 · 秋水共长天一色",
 		Intro:      "滕王阁在江西南昌赣江东岸，唐永徽四年（653）由滕王李元婴始建。上元二年（675）王勃作《滕王阁序》，此阁遂名扬千古。此后一千三百余年间屡毁屡建，今阁为 1989 年依梁思成复原草图重建的仿宋式建筑。",
-		HeroPrompt: "Lavish traditional Chinese palace painting of Tengwang Pavilion, towering three-tiered pavilion with vivid vermilion columns, emerald green glazed roof tiles, abundant gold ornamental details, hanging red lanterns, ornate golden auspicious cloud patterns, dramatic golden sunset over a wide river, crimson and gold clouds, flying cranes, misty layered mountains, rich saturated colors, opulent luxurious classical aesthetic, ultra detailed, no text, no watermark",
+		HeroPrompt: "images/hero.jpg",
 		Stats: []Stat{
 			{Label: "始建至今", Value: "1373 年"},
 			{Label: "文物与史迹", Value: "8 件"},

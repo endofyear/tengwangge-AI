@@ -24,7 +24,7 @@ async function callApi<T>(path: string, init?: RequestInit): Promise<T> {
 
 function loadBundle(): Promise<StaticBundle> {
   if (!bundlePromise) {
-    bundlePromise = fetch(`${import.meta.env.BASE_URL}data.json`).then((res) => {
+    bundlePromise = fetch(`${import.meta.env.BASE_URL}data.json`, { cache: 'no-store' }).then((res) => {
       if (!res.ok) throw new Error('静态数据加载失败')
       return res.json() as Promise<StaticBundle>
     })
@@ -105,7 +105,9 @@ export function ask(question: string): Promise<AskResult> {
   )
 }
 
-/** 统一生成配图地址；生成失败时组件会回退到文字纹样。 */
+/** 配图地址：本地静态图直接返回，其余按文生图接口拼装。 */
 export function imageUrl(prompt: string, size = 'square_hd') {
+  if (!prompt) return ''
+  if (/^(https?:|images\/|\/)/.test(prompt)) return prompt
   return `https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=${encodeURIComponent(prompt)}&image_size=${size}`
 }

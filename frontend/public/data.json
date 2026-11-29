@@ -3,7 +3,7 @@
     "title": "滕王阁",
     "subtitle": "落霞与孤鹜齐飞 · 秋水共长天一色",
     "intro": "滕王阁在江西南昌赣江东岸，唐永徽四年（653）由滕王李元婴始建。上元二年（675）王勃作《滕王阁序》，此阁遂名扬千古。此后一千三百余年间屡毁屡建，今阁为 1989 年依梁思成复原草图重建的仿宋式建筑。",
-    "heroPrompt": "Lavish traditional Chinese palace painting of Tengwang Pavilion, towering three-tiered pavilion with vivid vermilion columns, emerald green glazed roof tiles, abundant gold ornamental details, hanging red lanterns, ornate golden auspicious cloud patterns, dramatic golden sunset over a wide river, crimson and gold clouds, flying cranes, misty layered mountains, rich saturated colors, opulent luxurious classical aesthetic, ultra detailed, no text, no watermark",
+    "heroPrompt": "images/hero.jpg",
     "stats": [
       {
         "label": "始建至今",
@@ -41,7 +41,7 @@
       "tagline": "滕王阁因一篇序文而名满天下",
       "glyph": "序",
       "accent": "#9e2b25",
-      "imagePrompt": "Chinese ink wash still life, an opened ancient rice paper scroll with elegant brush calligraphy, ink brush and inkstone on a wooden desk, warm beige tones, soft window light, museum quality, no text watermark",
+      "imagePrompt": "images/tengwangge-xu.jpg",
       "position": "文本传世 · 收于《王子安集》",
       "fact": "全名《秋日登洪府滕王阁饯别序》，一名《滕王阁诗序》",
       "intro": [
@@ -113,7 +113,7 @@
       "tagline": "韩愈未曾登阁，却为它写下“江南第一”",
       "glyph": "碑",
       "accent": "#6b4f2a",
-      "imagePrompt": "Chinese stone stele with engraved classical Chinese characters, weathered grey stone, moss at the base, temple courtyard background, soft daylight, documentary photography, no watermark",
+      "imagePrompt": "images/hanyu-ji.jpg",
       "position": "碑记 · 收于《昌黎先生集》",
       "fact": "韩愈自述“未得造观”，凭图画与传闻作记",
       "intro": [
@@ -176,7 +176,7 @@
       "tagline": "阁以王名：一位宗室都督与洪州的营建",
       "glyph": "王",
       "accent": "#3f6b5e",
-      "imagePrompt": "Traditional Chinese portrait painting of a Tang dynasty nobleman in round collar robe and futou hat, seated, muted mineral colors on silk, aged texture, museum painting style, no text",
+      "imagePrompt": "images/li-yingyuan.jpg",
       "position": "人物 · 《旧唐书》有传",
       "fact": "唐高祖李渊第二十二子，贞观十三年封滕王",
       "intro": [
@@ -242,7 +242,7 @@
       "tagline": "从一片瓦当，想象唐代楼阁的屋顶",
       "glyph": "瓦",
       "accent": "#8a5a3b",
-      "imagePrompt": "Close-up museum photograph of a Tang dynasty grey terracotta roof tile end with eight-petal lotus pattern, subtle soil encrustation, dark background, dramatic museum lighting, macro detail",
+      "imagePrompt": "images/wadang.jpg",
       "position": "建筑构件 · 檐口端饰",
       "fact": "瓦当兼具护檐与装饰之用，唐代流行莲花纹",
       "intro": [
@@ -295,7 +295,7 @@
       "tagline": "陆羽《茶经》里被评“褐”的洪州瓷",
       "glyph": "瓷",
       "accent": "#2f6b73",
-      "imagePrompt": "Museum still life of Tang dynasty celadon glazed ceramic bowl and ewer with brownish green glaze, soft reflections, pale grey background, professional artifact photography, no text",
+      "imagePrompt": "images/hongzhou-yao.jpg",
       "position": "陶瓷 · 唐代六大青瓷名窑之一",
       "fact": "窑址位于今江西丰城一带，唐代已烧造青瓷",
       "intro": [
@@ -349,7 +349,7 @@
       "tagline": "朝代更迭中的一次次重建",
       "glyph": "重",
       "accent": "#7a5c8a",
-      "imagePrompt": "Ancient Chinese stone inscription tablet in a dim hall, rows of carved characters, rubbing texture, warm side light, historical archive feeling, no watermark",
+      "imagePrompt": "images/ming-bei.jpg",
       "position": "碑刻 · 地方官倡修",
       "fact": "明代多次重修，碑记详列倡修官员、捐资者与工期",
       "intro": [
@@ -414,7 +414,7 @@
       "tagline": "毁于兵火之前，它曾是什么样子",
       "glyph": "图",
       "accent": "#4a6fa5",
-      "imagePrompt": "Qing dynasty style Chinese landscape painting of a three-story pavilion with curved eaves beside a wide river, boats and distant hills, muted blue and ochre mineral pigments on aged silk, no text",
+      "imagePrompt": "images/qing-tu.jpg",
       "position": "图像 · 方志插图与版画",
       "fact": "原阁于 1926 年毁于兵火，原构不存",
       "intro": [
@@ -469,7 +469,7 @@
       "tagline": "一张 1942 年的草图，成为重建的设计依据",
       "glyph": "绘",
       "accent": "#a8791f",
-      "imagePrompt": "Vintage architectural pencil and ink sketch of a multi-tiered Chinese pavilion on aged tracing paper, measured drawing with annotations, sepia tones, archival document, no readable text",
+      "imagePrompt": "images/liangsicheng.jpg",
       "position": "图纸 · 中国营造学社",
       "fact": "1989 年落成的新阁以梁思成复原草图为主要设计依据",
       "intro": [

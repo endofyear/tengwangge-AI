@@ -2822,6 +2822,210 @@ body {
   }
 }
 
+/* ---------- 华丽背景与金饰 ---------- */
+body {
+  background-color: #f3ecdc;
+  background-image: radial-gradient(circle at 12% 6%, rgba(176, 138, 62, 0.2), transparent 40%),
+    radial-gradient(circle at 88% 12%, rgba(156, 43, 35, 0.14), transparent 44%),
+    radial-gradient(circle at 72% 88%, rgba(63, 107, 94, 0.1), transparent 46%),
+    repeating-linear-gradient(45deg, rgba(176, 138, 62, 0.05) 0 1px, transparent 1px 16px),
+    repeating-linear-gradient(-45deg, rgba(176, 138, 62, 0.05) 0 1px, transparent 1px 16px);
+  background-attachment: fixed;
+}
+
+.site-header {
+  position: relative;
+  background: linear-gradient(to bottom, rgba(249, 243, 229, 0.96), rgba(243, 234, 216, 0.88));
+  box-shadow: 0 2px 22px rgba(120, 90, 40, 0.08);
+}
+
+.site-header::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(176, 138, 62, 0.65), rgba(156, 43, 35, 0.45), rgba(176, 138, 62, 0.65), transparent);
+}
+
+.brand-seal {
+  background: linear-gradient(160deg, #ab3128, #7c1c16);
+  box-shadow: inset 0 0 0 2px rgba(255, 214, 150, 0.45), 0 4px 14px rgba(120, 20, 10, 0.28);
+}
+
+.hero-bg {
+  filter: saturate(1.12) contrast(1.04);
+}
+
+.hero-veil {
+  background: radial-gradient(rgba(255, 230, 175, 0.45) 0.7px, transparent 1.3px),
+    radial-gradient(rgba(255, 220, 160, 0.3) 0.6px, transparent 1.2px),
+    repeating-linear-gradient(135deg, rgba(226, 190, 110, 0.045) 0 1px, transparent 1px 18px),
+    radial-gradient(ellipse at 68% 14%, rgba(226, 170, 70, 0.4), transparent 52%),
+    radial-gradient(circle at 16% 88%, rgba(150, 30, 22, 0.45), transparent 58%),
+    linear-gradient(118deg, rgba(110, 22, 14, 0.3), transparent 42%, rgba(206, 152, 58, 0.16)),
+    linear-gradient(to top, rgba(26, 15, 9, 0.95) 2%, rgba(38, 20, 12, 0.6) 45%, rgba(48, 26, 14, 0.26));
+  background-size: 137px 131px, 211px 197px, auto, auto, auto, auto, auto;
+}
+
+.hero::before,
+.hero::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero::before {
+  inset: 14px;
+  border: 1px solid rgba(226, 190, 110, 0.62);
+  background: linear-gradient(#e6c27c, #e6c27c) left top / 34px 2px no-repeat,
+    linear-gradient(#e6c27c, #e6c27c) left top / 2px 34px no-repeat,
+    linear-gradient(#e6c27c, #e6c27c) right top / 34px 2px no-repeat,
+    linear-gradient(#e6c27c, #e6c27c) right top / 2px 34px no-repeat,
+    linear-gradient(#e6c27c, #e6c27c) left bottom / 34px 2px no-repeat,
+    linear-gradient(#e6c27c, #e6c27c) left bottom / 2px 34px no-repeat,
+    linear-gradient(#e6c27c, #e6c27c) right bottom / 34px 2px no-repeat,
+    linear-gradient(#e6c27c, #e6c27c) right bottom / 2px 34px no-repeat;
+  box-shadow: inset 0 0 70px rgba(212, 168, 74, 0.16);
+}
+
+.hero::after {
+  inset: 22px;
+  border: 1px solid rgba(226, 190, 110, 0.26);
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title {
+  color: transparent;
+  background: linear-gradient(180deg, #fff7e6 8%, #f2dcaa 55%, #d8b066 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  text-shadow: 0 12px 42px rgba(0, 0, 0, 0.35);
+}
+
+.hero-title-en {
+  color: rgba(230, 198, 138, 0.9);
+  -webkit-text-fill-color: currentColor;
+}
+
+.hero-stats {
+  border-top-color: rgba(212, 175, 55, 0.38);
+}
+
+.hero-stats dd {
+  color: #f3dcae;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.4);
+}
+
+.hero-actions .btn-primary {
+  background: linear-gradient(160deg, #ab3128, #7f1e17);
+  box-shadow: inset 0 0 0 1px rgba(255, 214, 150, 0.4), 0 12px 28px rgba(120, 20, 10, 0.3);
+}
+
+.hero-actions .btn-ghost {
+  background: rgba(20, 12, 8, 0.18);
+  border-color: rgba(214, 178, 92, 0.45);
+}
+
+.page-head h1 {
+  position: relative;
+}
+
+.page-head h1::after {
+  content: '';
+  display: block;
+  width: 58px;
+  height: 2px;
+  margin-top: 10px;
+  background: linear-gradient(90deg, var(--red), var(--gold), transparent);
+}
+
+.section-no {
+  color: var(--red-deep);
+  border-color: rgba(176, 138, 62, 0.55);
+  box-shadow: inset 0 0 0 4px rgba(176, 138, 62, 0.07);
+}
+
+.tl-card {
+  background: linear-gradient(155deg, rgba(255, 252, 244, 0.94), rgba(249, 240, 222, 0.9));
+  border-color: rgba(176, 138, 62, 0.24);
+  box-shadow: inset 0 1px 0 rgba(226, 190, 110, 0.38);
+}
+
+.tl-item:hover .tl-card {
+  border-color: rgba(176, 138, 62, 0.5);
+  box-shadow: 0 16px 36px rgba(90, 60, 20, 0.13);
+}
+
+.artifact-card {
+  background: linear-gradient(165deg, #fffdf8, #faf3e4);
+  border-color: rgba(176, 138, 62, 0.26);
+  box-shadow: inset 0 1px 0 rgba(226, 190, 110, 0.4);
+}
+
+.artifact-card:hover {
+  border-color: rgba(176, 138, 62, 0.45);
+  box-shadow: 0 24px 48px rgba(90, 60, 20, 0.17), 0 0 0 1px rgba(176, 138, 62, 0.22);
+}
+
+.filter-chip {
+  border-color: rgba(176, 138, 62, 0.32);
+  background: linear-gradient(160deg, rgba(255, 252, 245, 0.9), rgba(249, 241, 226, 0.8));
+}
+
+.filter-chip.active {
+  background: linear-gradient(160deg, #a93127, #7f1e17);
+  border-color: #8c221b;
+  box-shadow: inset 0 0 0 1px rgba(255, 214, 150, 0.32);
+}
+
+.chat,
+.ask-cta {
+  background: linear-gradient(170deg, #fffdf8, #fbf3e4);
+  border-color: rgba(176, 138, 62, 0.28);
+}
+
+.msg.user p {
+  background: linear-gradient(160deg, #a93127, #7f1e17);
+  box-shadow: inset 0 0 0 1px rgba(255, 214, 150, 0.25);
+}
+
+.answer {
+  background: linear-gradient(160deg, rgba(249, 241, 226, 0.85), rgba(244, 235, 218, 0.65));
+}
+
+.source-item,
+.highlight,
+.fact-card > div,
+.aside-card {
+  border-color: rgba(176, 138, 62, 0.22);
+}
+
+.article-panel {
+  background: linear-gradient(180deg, rgba(252, 248, 240, 0.92), rgba(245, 237, 222, 0.96));
+}
+
+.page-nav a {
+  border-color: rgba(176, 138, 62, 0.38);
+}
+
+@media (min-width: 761px) {
+  .screen::after {
+    content: '';
+    position: absolute;
+    inset: 6px;
+    border: 1px solid rgba(176, 138, 62, 0.22);
+    box-shadow: inset 0 0 60px rgba(176, 138, 62, 0.06);
+    pointer-events: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

@@ -491,7 +491,7 @@ func meta() SiteMeta {
 		Title:      "滕王阁",
 		Subtitle:   "落霞与孤鹜齐飞 · 秋水共长天一色",
 		Intro:      "滕王阁在江西南昌赣江东岸，唐永徽四年（653）由滕王李元婴始建。上元二年（675）王勃作《滕王阁序》，此阁遂名扬千古。此后一千三百余年间屡毁屡建，今阁为 1989 年依梁思成复原草图重建的仿宋式建筑。",
-		HeroPrompt: "Traditional Chinese ink and light color landscape painting, a grand three-tiered pavilion with upturned eaves standing on the bank of a wide river at sunset, misty distant mountains, wild geese flying, warm gold and deep ink tones, elegant classical aesthetic, no text, no watermark",
+		HeroPrompt: "Lavish traditional Chinese palace painting of Tengwang Pavilion, towering three-tiered pavilion with vivid vermilion columns, emerald green glazed roof tiles, abundant gold ornamental details, hanging red lanterns, ornate golden auspicious cloud patterns, dramatic golden sunset over a wide river, crimson and gold clouds, flying cranes, misty layered mountains, rich saturated colors, opulent luxurious classical aesthetic, ultra detailed, no text, no watermark",
 		Stats: []Stat{
 			{Label: "始建至今", Value: "1373 年"},
 			{Label: "文物与史迹", Value: "8 件"},

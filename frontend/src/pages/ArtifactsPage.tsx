@@ -44,8 +44,8 @@ export default function ArtifactsPage() {
       <ArtifactGrid items={filtered} fill />
 
       <div className="screen-foot">
-        <Link className="text-link" to="/ask">
-          对文物有疑问？去问史 →
+        <Link className="text-link" to="/quiz">
+          读完了？去文史答题 →
         </Link>
       </div>
     </div>

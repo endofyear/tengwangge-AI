@@ -177,11 +177,8 @@ export default function ArtifactPage() {
                           ) : (
                             <span className="btn btn-small disabled">暂无在线全文</span>
                           )}
-                          <button
-                            className="btn btn-small ghost"
-                            onClick={() => navigate(`/ask?q=${encodeURIComponent(`《${s.title}》讲了什么？`)}`)}
-                          >
-                            就这条史料提问
+                          <button className="btn btn-small ghost" onClick={() => navigate('/quiz')}>
+                            去文史答题
                           </button>
                         </div>
                       </div>

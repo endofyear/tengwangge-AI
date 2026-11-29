@@ -91,10 +91,20 @@ export interface FAQEntry {
   artifactIds: string[]
 }
 
+export interface QuizQuestion {
+  id: string
+  question: string
+  options: string[]
+  answer: number
+  explain: string
+  artifactId: string
+}
+
 /** 纯静态部署时使用的整包数据（由后端 -export 生成）。 */
 export interface StaticBundle {
   meta: SiteMeta
   artifacts: Artifact[]
   timeline: TimelineEvent[]
   faqs: FAQEntry[]
+  quiz: QuizQuestion[]
 }

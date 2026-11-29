@@ -22,8 +22,8 @@ export default function Hero({ meta }: { meta: SiteMeta }) {
           <Link className="btn btn-ghost" to="/timeline">
             阁之沿革
           </Link>
-          <Link className="btn btn-ghost" to="/ask">
-            向阁问史
+          <Link className="btn btn-ghost" to="/quiz">
+            文史答题
           </Link>
         </div>
         <dl className="hero-stats">

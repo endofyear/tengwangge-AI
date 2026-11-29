@@ -65,6 +65,98 @@ type FAQEntry struct {
 	ArtifactIDs []string `json:"artifactIds"`
 }
 
+type QuizQuestion struct {
+	ID         string   `json:"id"`
+	Question   string   `json:"question"`
+	Options    []string `json:"options"`
+	Answer     int      `json:"answer"`
+	Explain    string   `json:"explain"`
+	ArtifactID string   `json:"artifactId"`
+}
+
+var quiz = []QuizQuestion{
+	{
+		ID:         "q1",
+		Question:   "滕王阁始建于哪一年？",
+		Options:    []string{"唐永徽四年（653）", "唐上元二年（675）", "唐元和十五年（820）", "北宋元丰年间"},
+		Answer:     0,
+		Explain:    "唐永徽四年，滕王李元婴都督洪州，在赣江之滨营建楼阁，即后世所称滕王阁。",
+		ArtifactID: "li-yingyuan",
+	},
+	{
+		ID:         "q2",
+		Question:   "王勃写下《滕王阁序》是在哪一年？",
+		Options:    []string{"唐永徽四年（653）", "唐上元二年（675）", "唐元和十五年（820）", "明万历年间"},
+		Answer:     1,
+		Explain:    "上元二年，王勃途经洪州，适逢阎伯屿重修滕王阁落成，宴饮于阁上，即席写下这篇序文。",
+		ArtifactID: "tengwangge-xu",
+	},
+	{
+		ID:         "q3",
+		Question:   "“落霞与孤鹜齐飞”的下一句是？",
+		Options:    []string{"秋水共长天一色", "烟光凝而暮山紫", "响穷彭蠡之滨", "钟鸣鼎食之家"},
+		Answer:     0,
+		Explain:    "“落霞与孤鹜齐飞，秋水共长天一色”以色彩与动静相对照，是描写江天暮色的千古名句，出自《滕王阁序》。",
+		ArtifactID: "tengwangge-xu",
+	},
+	{
+		ID:         "q4",
+		Question:   "最初主持营建滕王阁的唐宗室是？",
+		Options:    []string{"滕王李元婴", "韩愈", "阎伯屿", "王勃"},
+		Answer:     0,
+		Explain:    "滕王李元婴为唐高祖之子，任洪州都督期间主持营建此阁，阁名亦由此而来。",
+		ArtifactID: "li-yingyuan",
+	},
+	{
+		ID:         "q5",
+		Question:   "韩愈《新修滕王阁记》作于哪一年？",
+		Options:    []string{"唐上元二年（675）", "唐元和十五年（820）", "宋绍兴年间", "清乾隆年间"},
+		Answer:     1,
+		Explain:    "元和十五年，刺史王仲舒重修滕王阁，韩愈为此作《新修滕王阁记》，称其“江南第一”。",
+		ArtifactID: "hanyu-ji",
+	},
+	{
+		ID:         "q6",
+		Question:   "1926 年，滕王阁经历了什么？",
+		Options:    []string{"毁于兵火", "迁建城西", "首次改为博物馆", "由梁思成重建"},
+		Answer:     0,
+		Explain:    "旧阁在战火中被焚毁，原构不存；具体经过待据民国报刊与方志进一步核校。",
+		ArtifactID: "qing-tu",
+	},
+	{
+		ID:         "q7",
+		Question:   "现存滕王阁于哪一年重建落成？",
+		Options:    []string{"1926 年", "1942 年", "1989 年", "1999 年"},
+		Answer:     2,
+		Explain:    "1989 年 10 月 8 日（重阳），依据重建方案设计的仿宋式新阁落成，即今日所见之阁。",
+		ArtifactID: "liangsicheng",
+	},
+	{
+		ID:         "q8",
+		Question:   "梁思成绘制滕王阁重建草图大致在何时？",
+		Options:    []string{"1912 年", "1934 年", "1942 年", "1978 年"},
+		Answer:     2,
+		Explain:    "1942 年，建筑学家梁思成等绘制滕王阁复原草图，尝试推想宋代式样，为后来的重建提供参照。",
+		ArtifactID: "liangsicheng",
+	},
+	{
+		ID:         "q9",
+		Question:   "唐代莲花纹瓦当的主要装饰纹样是？",
+		Options:    []string{"莲花", "饕餮", "云龙", "牡丹"},
+		Answer:     0,
+		Explain:    "瓦当当面以八瓣莲花为中心，莲瓣饱满，是唐代建筑构件上常见的装饰题材。",
+		ArtifactID: "wadang",
+	},
+	{
+		ID:         "q10",
+		Question:   "唐代洪州窑以哪类瓷器著称？",
+		Options:    []string{"青瓷", "青花瓷", "粉彩瓷", "珐琅彩"},
+		Answer:     0,
+		Explain:    "洪州窑是唐代南方重要瓷窑，以青瓷为主，釉色青绿，与陆羽《茶经》所记相印证。",
+		ArtifactID: "hongzhou-yao",
+	},
+}
+
 type Stat struct {
 	Label string `json:"label"`
 	Value string `json:"value"`

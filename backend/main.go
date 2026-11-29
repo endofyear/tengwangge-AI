@@ -15,10 +15,11 @@ type StaticBundle struct {
 	Artifacts []Artifact      `json:"artifacts"`
 	Timeline  []TimelineEvent `json:"timeline"`
 	FAQs      []FAQEntry      `json:"faqs"`
+	Quiz      []QuizQuestion  `json:"quiz"`
 }
 
 func writeStatic(path string) error {
-	bundle := StaticBundle{Meta: meta(), Artifacts: artifacts, Timeline: timeline, FAQs: faqs}
+	bundle := StaticBundle{Meta: meta(), Artifacts: artifacts, Timeline: timeline, FAQs: faqs, Quiz: quiz}
 	buf, err := json.MarshalIndent(bundle, "", "  ")
 	if err != nil {
 		return err
@@ -81,6 +82,10 @@ func main() {
 			return
 		}
 		writeJSON(w, http.StatusOK, a)
+	})
+
+	mux.HandleFunc("GET /api/quiz", func(w http.ResponseWriter, r *http.Request) {
+		writeJSON(w, http.StatusOK, map[string]any{"items": quiz})
 	})
 
 	mux.HandleFunc("GET /api/timeline", func(w http.ResponseWriter, r *http.Request) {

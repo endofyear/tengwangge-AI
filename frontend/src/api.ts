@@ -1,5 +1,5 @@
 import { askLocal } from './lib/localEngine'
-import type { Artifact, ArtifactSummary, AskResult, SiteMeta, StaticBundle, TimelineEvent } from './types'
+import type { Artifact, ArtifactSummary, AskResult, QuizQuestion, SiteMeta, StaticBundle, TimelineEvent } from './types'
 
 type Mode = 'probe' | 'api' | 'static'
 
@@ -83,6 +83,13 @@ export function getArtifact(id: string): Promise<Artifact> {
       if (!found) throw new Error('未找到该文物')
       return found
     },
+  )
+}
+
+export function getQuiz(): Promise<QuizQuestion[]> {
+  return withFallback(
+    () => callApi<{ items: QuizQuestion[] }>('/api/quiz').then((r) => r.items),
+    (b) => b.quiz ?? [],
   )
 }
 

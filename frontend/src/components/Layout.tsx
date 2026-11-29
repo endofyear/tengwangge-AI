@@ -6,7 +6,7 @@ const navItems = [
   { to: '/', label: '首页', num: '01' },
   { to: '/timeline', label: '沿革', num: '02' },
   { to: '/artifacts', label: '文物', num: '03' },
-  { to: '/ask', label: '问史', num: '04' },
+  { to: '/quiz', label: '答题', num: '04' },
 ]
 
 export default function Layout() {

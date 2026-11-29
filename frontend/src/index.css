@@ -2425,13 +2425,11 @@ body {
 }
 
 .tl-text {
-  display: -webkit-box;
-  flex: 1;
-  overflow: hidden;
+  display: block;
+  margin-top: 4px;
   font-size: 12.5px;
-  line-height: 1.65;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
+  line-height: 1.7;
+  color: var(--ink-soft);
 }
 
 .tl-more {
@@ -3023,6 +3021,288 @@ body {
     border: 1px solid rgba(176, 138, 62, 0.22);
     box-shadow: inset 0 0 60px rgba(176, 138, 62, 0.06);
     pointer-events: none;
+  }
+}
+
+/* ---------- 其他页面统一华丽风 ---------- */
+.btn-primary {
+  background: linear-gradient(160deg, #ab3128, #7f1e17);
+  box-shadow: inset 0 0 0 1px rgba(255, 214, 150, 0.36), 0 10px 24px rgba(120, 20, 10, 0.22);
+}
+
+.screen {
+  z-index: 0;
+}
+
+.screen::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: radial-gradient(circle at 10% 12%, rgba(176, 138, 62, 0.12), transparent 34%),
+    radial-gradient(circle at 90% 86%, rgba(156, 43, 35, 0.08), transparent 38%);
+}
+
+.screen-home::before {
+  display: none;
+}
+
+.page-head {
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(176, 138, 62, 0.16);
+}
+
+.page-head::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(156, 43, 35, 0.8), rgba(176, 138, 62, 0.7) 26%, rgba(176, 138, 62, 0.16) 72%, transparent);
+}
+
+.page-kicker {
+  display: inline-block;
+  padding: 2px 10px;
+  letter-spacing: 0.24em;
+  color: var(--red-deep);
+  background: rgba(255, 251, 241, 0.65);
+  border: 1px solid rgba(176, 138, 62, 0.5);
+  border-radius: 999px;
+}
+
+/* 沿革卡：金线压边 + 菱形年份 */
+.tl-year {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--red-deep);
+}
+
+.tl-year::before {
+  content: '◆';
+  font-size: 7px;
+  color: var(--gold);
+}
+
+.tl-card {
+  border-left: 2px solid rgba(176, 138, 62, 0.55);
+}
+
+.tl-item:hover .tl-card {
+  border-left-color: var(--red);
+}
+
+/* 文物卡：悬停显内金框 */
+.artifact-card {
+  position: relative;
+}
+
+.artifact-card::after {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid transparent;
+  transition: border-color 0.25s ease;
+  pointer-events: none;
+}
+
+.artifact-card:hover::after {
+  border-color: rgba(226, 190, 110, 0.55);
+}
+
+/* 文物详情：左图金框，右栏金线分隔 */
+.article-visual::after {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(226, 190, 110, 0.5);
+  pointer-events: none;
+}
+
+.article-panel {
+  border-left: 1px solid rgba(176, 138, 62, 0.28);
+  box-shadow: inset 16px 0 36px rgba(120, 90, 40, 0.05);
+}
+
+.detail-h3 span::before {
+  content: '◆';
+  margin-right: 8px;
+  font-size: 8px;
+  color: var(--gold);
+  vertical-align: 2px;
+}
+
+.fact-card {
+  background: linear-gradient(160deg, rgba(255, 252, 244, 0.92), rgba(249, 240, 222, 0.7));
+  border: 1px solid rgba(176, 138, 62, 0.28);
+}
+
+.highlight {
+  background: rgba(255, 252, 244, 0.6);
+  border: 1px solid rgba(176, 138, 62, 0.18);
+}
+
+.source-item.open {
+  border-left: 2px solid rgba(176, 138, 62, 0.6);
+}
+
+/* 问史：侧栏金线、对话面板金边 */
+.ask-side h2 {
+  position: relative;
+  padding-bottom: 12px;
+  font-size: clamp(20px, 2vw, 26px);
+}
+
+.ask-side h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 56px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--red), var(--gold));
+}
+
+.ask-steps li span {
+  color: #fff6e6;
+  background: linear-gradient(160deg, #a93127, #7f1e17);
+  box-shadow: inset 0 0 0 1px rgba(255, 214, 150, 0.35);
+}
+
+.chat {
+  box-shadow: 0 24px 60px rgba(100, 70, 30, 0.12), inset 0 0 0 1px rgba(226, 190, 110, 0.35);
+}
+
+.chat-input textarea {
+  background: rgba(255, 253, 247, 0.92);
+  border-color: rgba(176, 138, 62, 0.3);
+}
+
+.chat-input textarea:focus {
+  border-color: rgba(156, 43, 35, 0.55);
+  box-shadow: 0 0 0 3px rgba(176, 138, 62, 0.14);
+}
+
+@media (max-width: 760px) {
+  .article-panel {
+    border-left: 0;
+  }
+}
+
+/* 筛选条压成一行，避免挤占卡片高度 */
+.filter-row {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+
+.filter-row::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-chip {
+  flex: none;
+  padding: 5px 12px;
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+
+.filter-chip span {
+  margin-left: 5px;
+  font-size: 10px;
+  opacity: 0.8;
+}
+
+.artifact-grid.fill .artifact-media {
+  min-height: 64px;
+}
+
+@media (min-width: 761px) and (max-height: 760px) {
+  .page-kicker {
+    display: none;
+  }
+
+  .page-head {
+    padding-bottom: 10px;
+  }
+
+  .page-head h1::after {
+    display: none;
+  }
+}
+
+/* 沿革卡：年份移入卡内右上，压缩行高，保证一屏三行文字完整 */
+@media (min-width: 761px) {
+  .tl-item {
+    position: relative;
+    min-height: 0;
+  }
+
+  .tl-year {
+    position: absolute;
+    top: 7px;
+    right: 11px;
+    z-index: 2;
+    display: block;
+    margin: 0;
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    color: var(--ink-mute);
+    text-align: right;
+  }
+
+  .tl-year::before {
+    display: none;
+  }
+
+  .tl-card {
+    height: 100%;
+    padding: 9px 12px;
+    gap: 2px;
+  }
+
+  .tl-index {
+    font-size: 9.5px;
+    letter-spacing: 0.18em;
+    color: rgba(156, 43, 35, 0.65);
+  }
+
+  .tl-title {
+    padding-right: 42px;
+    margin: 0;
+    font-size: 13.5px;
+    letter-spacing: 0.06em;
+  }
+
+  .tl-text {
+    display: block;
+    max-height: none;
+    margin-top: 3px;
+    overflow: visible;
+    font-size: 11.5px;
+    line-height: 1.6;
+    -webkit-box-orient: initial;
+    -webkit-line-clamp: unset;
+  }
+}
+
+@media (min-width: 761px) {
+  .screen:not(.screen-home)::after {
+    border-color: rgba(176, 138, 62, 0.26);
+    background: linear-gradient(rgba(226, 190, 110, 0.55), rgba(226, 190, 110, 0.55)) left top / 24px 2px no-repeat,
+      linear-gradient(rgba(226, 190, 110, 0.55), rgba(226, 190, 110, 0.55)) left top / 2px 24px no-repeat,
+      linear-gradient(rgba(226, 190, 110, 0.55), rgba(226, 190, 110, 0.55)) right top / 24px 2px no-repeat,
+      linear-gradient(rgba(226, 190, 110, 0.55), rgba(226, 190, 110, 0.55)) right top / 2px 24px no-repeat,
+      linear-gradient(rgba(226, 190, 110, 0.55), rgba(226, 190, 110, 0.55)) left bottom / 24px 2px no-repeat,
+      linear-gradient(rgba(226, 190, 110, 0.55), rgba(226, 190, 110, 0.55)) left bottom / 2px 24px no-repeat,
+      linear-gradient(rgba(226, 190, 110, 0.55), rgba(226, 190, 110, 0.55)) right bottom / 24px 2px no-repeat,
+      linear-gradient(rgba(226, 190, 110, 0.55), rgba(226, 190, 110, 0.55)) right bottom / 2px 24px no-repeat;
   }
 }
 

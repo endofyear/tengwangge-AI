@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { imageUrl } from '../api'
 import type { SiteMeta } from '../types'
 
@@ -15,12 +16,12 @@ export default function Hero({ meta }: { meta: SiteMeta }) {
         <p className="hero-quote">{meta.subtitle}</p>
         <p className="hero-intro">{meta.intro}</p>
         <div className="hero-actions">
-          <a className="btn btn-primary" href="#artifacts">
+          <Link className="btn btn-primary" to="/artifacts">
             探索文物
-          </a>
-          <a className="btn btn-ghost" href="#ask">
+          </Link>
+          <Link className="btn btn-ghost" to="/ask">
             向阁问史
-          </a>
+          </Link>
         </div>
         <dl className="hero-stats">
           {meta.stats.map((s) => (
@@ -31,10 +32,10 @@ export default function Hero({ meta }: { meta: SiteMeta }) {
           ))}
         </dl>
       </div>
-      <a className="hero-scroll" href="#timeline">
+      <Link className="hero-scroll" to="/timeline">
         <span>壹 · 阁之沿革</span>
         <i />
-      </a>
+      </Link>
     </section>
   )
 }

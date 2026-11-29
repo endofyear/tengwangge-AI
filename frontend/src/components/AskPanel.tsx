@@ -2,15 +2,9 @@ import { useEffect, useRef, useState } from 'react'
 import { ask } from '../api'
 import type { AskResult } from '../types'
 
-interface AskRequest {
-  id: number
-  text: string
-}
-
 interface Props {
   suggestions: string[]
-  askRequest: AskRequest | null
-  onRequestHandled: () => void
+  initialQuestion?: string
   onOpenArtifact: (artifactId: string, sourceId?: string) => void
 }
 
@@ -27,12 +21,12 @@ const confidenceLabel: Record<string, string> = {
 let seq = 0
 const nextId = () => ++seq
 
-export default function AskPanel({ suggestions, askRequest, onRequestHandled, onOpenArtifact }: Props) {
+export default function AskPanel({ suggestions, initialQuestion, onOpenArtifact }: Props) {
   const [messages, setMessages] = useState<Message[]>([])
   const [input, setInput] = useState('')
   const [loading, setLoading] = useState(false)
   const listRef = useRef<HTMLDivElement>(null)
-  const handledRef = useRef<number | null>(null)
+  const startedRef = useRef(false)
 
   const submit = async (raw: string) => {
     const question = raw.trim()
@@ -52,12 +46,12 @@ export default function AskPanel({ suggestions, askRequest, onRequestHandled, on
   }
 
   useEffect(() => {
-    if (!askRequest || handledRef.current === askRequest.id) return
-    handledRef.current = askRequest.id
-    void submit(askRequest.text)
-    onRequestHandled()
+    if (startedRef.current) return
+    startedRef.current = true
+    if (initialQuestion) void submit(initialQuestion)
+    // 仅在挂载时消费一次页面带入的问题
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [askRequest])
+  }, [])
 
   useEffect(() => {
     const el = listRef.current
@@ -75,7 +69,7 @@ export default function AskPanel({ suggestions, askRequest, onRequestHandled, on
     <div className="ask-layout">
       <div className="ask-side">
         <p className="ask-kicker">问史 · 知识库检索</p>
-        <h2>向阁问史，回答皆有出处</h2>
+        <h2>回答皆有出处</h2>
         <p className="ask-desc">
           输入关于滕王阁、文物或史料的问题。系统会在本地知识库中检索相关文物与史料原文，拼装成回答，并附上可点击的溯源出处。
         </p>
@@ -95,7 +89,7 @@ export default function AskPanel({ suggestions, askRequest, onRequestHandled, on
 
       <div className="chat">
         <div className="chat-log" ref={listRef}>
-          {messages.length === 0 && (
+          {messages.length === 0 && !loading && (
             <div className="chat-empty">
               <p className="chat-empty-title">可以这样问：</p>
               <div className="suggestion-row">
